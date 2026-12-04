@@ -5,5 +5,6 @@ window.COSMICAS = {
   tt: "https://www.tiktok.com/@cosmicas.pe",
   anuncio: "✦ ENVÍOS A LIMA Y PROVINCIAS ✦",
   // carpeta de fotos según la categoría escrita en productos.csv
-  carpetas: { "Acrílicos": "acrilicos", "Acero inoxidable": "acero-inoxidable", "Handmade": "handmade", "Statement": "statement" , "Charm": "charm"}
+  carpetas: { "Acrílicos": "acrilicos", "Acero inoxidable": "acero-inoxidable", "Handmade": "handmade", "Statement": "statement" , "Charm": "charm"
+             ,"Aretes": "aretes", "Bisutería": "bisuteria", "Cinturón": "cinturon", "Collar": "collar", "Lentes de Sol": "lentes-de-sol",  "Pañuelo": "panuelo"}
 };
